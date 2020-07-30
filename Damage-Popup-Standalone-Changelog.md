@@ -1,3 +1,7 @@
+V2.4
+* Removed Restoration Mod support
+* The medic crash and other crashes should now be fixed
+
 V2.31 test
 * Attempt fix 1 of multiplayer crash
 
