@@ -1,3 +1,7 @@
+V2.5
+* Re added Restoration Mod support
+* Improved the code to prevent future crashes
+
 V2.4
 * Removed Restoration Mod support
 * The medic crash and other crashes should now be fixed
