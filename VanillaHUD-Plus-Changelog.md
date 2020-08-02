@@ -1,3 +1,7 @@
+V1.8.1
+* Fixed crash with old damage popups
+* Fixed thefixespreventer crash
+
 V1.8
 * Fixed issues with the pager and converted enemy in the tab screen
 * Fixed holdout showing contract heat
