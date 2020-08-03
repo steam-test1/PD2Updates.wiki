@@ -1,3 +1,6 @@
+V1.8.3
+* Disabled old damage popups
+
 V1.8.2
 * Actually fixed fixespreventer crash
 * Attempt at fixing access violation crash 1
