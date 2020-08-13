@@ -21,3 +21,154 @@ V1.8
 * Added option to disable shooting through bots/jokers
 * Disabled other languages as they are to out of date and slow adding new features down
 * Added auto updates
+
+v1.7.1
+* Removed the Right Click In Inventory Mod
+* Fixed inventory crash
+* Added pager and converted enemy to the tab screen
+* Removed tab screen crash fix
+
+v1.7
+* Fixed crash with interaction at end stage screen
+* Added options to turn off joker names and hp
+* Increased the maximum chat scale
+* Disabled Rich Presense module it's probably not needed anymore
+* Added fixes from WolfHUD
+* Reduced the size of the danage popups alt option
+* Added duration for damage popups alt option
+* Added damage and kill color options for Enemy Health Circle
+* Added rainbow color to damage popups alt option
+* Rearranged damage popups options order
+* Reworked Enemy Health Circle now has damage feedback animation (based on HoxHUD V6)
+* Enemy Health Circle now shortens health display when above 1,000,000 to 1M
+* Enemy Health Circle text now scales based on health values
+* Enabled the customize HUDList Buff Height Offset setting for other HUDs, while still supporting MUI and NobleHUD without adjusting the settings
+* Added music shuffle from PocoHud
+* Made underdog aced animation is now compatible with other mods
+* Credit Bunnie( 2) for the following improvements and fixes
+* Fixed custody scale and added scale to waypoints
+* Fixed a skill name with the wrong title in HUDList
+* Added more joker waypoint options
+* Added Anti intimidated outlines by BangL
+* Added Right Click In Inventory by Undeadsewer
+* Added Swan Song Effect by Simon and Kingpin Injector by CVIII
+* Added an updated version of BurstFire by Seven to be compatible with more weapon stats mod
+* Kills by AI and peers is now the same color as the bodyshot color when using the damage popups alt options
+* Civilian popups can now be turned off when using the damage popups alt option
+* Changed the default damage popups alt colors
+* The damage popups alt damage numbers now fit in the glow animation
+* Added an updated version of Driving HUD by Kamikaze94
+* Damage Popups alt version will now only show damage above 1
+* Enemy Health Circle now shortens health display when above 1,000 to 1k
+* Added bodyshot flashing kill color option
+* Disabled some broken HUDList buffs
+* Added brothers grimm lag fix
+* Fixed HUDList Buff List Offset moving subtitles when changing values
+* Added option to enable original hostage box when using HUDList right list
+* Added an option to disable the custom wave counter
+* Replaced the glow texture for the underdog aced animation
+
+v1.6
+* Actually included stale lobby fix
+* Added NobleHUD support
+* Credit Bunnie( 2) for the following improvements and fixes
+* Fixed enemy health circle and enemy health conflicts
+* Fixed tab stats total hours getting cutoff
+* Added Improved stealth icons by Frosthaven (Off by default)
+* Fixed crash with Fading Contour mod
+* Fixed enemy health displaying when in custody
+* Added compatibility with Lobby Settings mod
+* Added Drill Interact Option by Eightan
+* Added compatibility with Restoration Mod HUDChat
+* Included the latest changes from WolfHUD
+* Clients can now see swat turrets health circle/bar
+* Added a modified version of Hud Scaling by Luffy
+
+V1.5
+* Changed mod priority
+* Change some default settings
+* Added Stale Lobby Fix by Snh20
+* Added contract heat icons by FrostHaven
+* Added poco crimenet
+* Cleanup the general hud menu and added a new submenu
+* Added some improvements to poco crimenet standalone by BangL
+* Added option to disable waypoint color by FrostHaven
+* Don't aggregate guards until mission goes loud by FrostHaven
+* When using the enemy health circle the hp by 100 instead of 10
+* You can switch between enemy health bar and circle without restarting
+* Credit Bunnie( 2) for the following improvements and fixes
+* Hides some sub options when main option is disabled
+* Disabled subtitle position when buffs aren't active
+* Added mouse support for custom chat
+* Fixed missing buff icon
+* Ai names will no longer cut off when teammate killcounters are enabled
+* Improved underdog aced effect
+* Re-added bullets pass through Ai
+* Fixed own jokers crash
+* Hide detected text when show suspicion percentage is active option
+* Added replace joker mod made by Seven
+* Added jokers have owners outline option by Seven
+* Added option to disable mask on text
+* Enabled chat in singleplayer
+* Improved assault time left timer
+* You can now resize subtitles
+* Added create empty lobby by Snh20
+* Added Driver's Neck Brace Removed (Vehicle View 360) by EdisLeado
+* Player talk icon for lobby
+* Always move total points spent
+* Added Inspire hint cooldown timer by Eightan
+* Fixed job heat color
+* Added ability to paste text into chat
+* Added options to show contract heat and redunction heat in contract broker
+* Added Steam Profile Redirection by Sora
+* Added total playtime in tab screen and preplanning
+* Fixed version number display
+
+V1.4
+* Credit Bunnie( 2) for the following improvements and fixes
+* Fixed own minions not working
+* Fixed for the ai stop icon and team colors not working with truncate name option
+* Improved disable heist time in chat
+* Added an option to disable time left in the joining dialog
+* Added options to disable more special pickups in HUDList
+* Added an option to hide ping text
+* Added HUDList options for player actions
+* Re enabled save lobby permission
+* Fixed inspire and armor timer text getting stuck
+* Made armor/anarchist perk deck buff just show cooldown
+* New optional setting for an alt icon for pacified civillians
+* Disabled background icon when the downcounter isnt being used
+* Made enemy helath circle and enemy healthbar being active at the same time
+* Fixed weapon_charge icon not showing
+* Other fixes
+* Fixed remove pager contour not working when HUDList is disabled
+* Added option to disable heist time in chat
+* Fixed crash when bulletstorm indicator is active and in custody
+* Moved inspire timer not to overlap with the health/armor circle
+* Improved bulletstorm indicator by Eightaan
+* Added headshot confirm circle by Schmuddel
+* Inverted Flashbang Glare no longer hides the HUD
+
+V1.3
+* Tweaked the flashbang code
+* Added option for inverted flashbang glare
+* Actually fixed preplanning folder crash
+* Changes from WolfHUD:
+* Updated Hide DLC Ad
+* Updated Rich Presence to support new heists
+* Updated HUDList to support new enemy and loot
+* Fixed bag pickup interaction text
+* Hide armor loot on mex_cooking
+
+V1.3.1
+* Fixed a crash when the inverted flashbang option is set to false
+
+V1.2
+* Added inverted flashbang glare by Snh20 modified by me
+* Fixed Preplanning folder crash
+* Fixed Preplanning controller crash
+* Fixed rich presence crash
+* Added back show ping for VanillaHUD by Frosthaven
+
+v1.1
+Fixed crash when inspire movement boost is active
