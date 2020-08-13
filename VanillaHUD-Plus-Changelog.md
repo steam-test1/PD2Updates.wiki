@@ -1,3 +1,7 @@
+V1.8.4
+* Removed Buy All Assets as it's part of the base game now
+* Fixed PrePlanning crash
+
 V1.8.3
 * Disabled old damage popups
 
