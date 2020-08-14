@@ -1,3 +1,6 @@
+V1.8.5
+* Fixed crash when using the colorized crimenet option
+
 V1.8.4
 * Removed Buy All Assets as it's part of the base game now
 * Fixed PrePlanning crash
