@@ -1,3 +1,6 @@
+V1.8.6
+* Fixed sfx volume step been too high
+
 V1.8.5
 * Fixed crash when using the colorized crimenet option
 
