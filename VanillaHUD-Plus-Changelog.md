@@ -1,3 +1,6 @@
+V1.8.7
+* Fixed HudList offsets resetting
+
 V1.8.6
 * Fixed sfx volume step been too high
 
