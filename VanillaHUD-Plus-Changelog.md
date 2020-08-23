@@ -1,3 +1,8 @@
+V1.8.8
+* Maybe fixed a damage popup crash
+* Re added WolfHUD damage popups (Also they may show when using Restoration Mod )
+* Fixed interaction timer scale begin hidden when Custom HUD Support is enabled
+
 V1.8.7
 * Fixed HudList offsets resetting
 
