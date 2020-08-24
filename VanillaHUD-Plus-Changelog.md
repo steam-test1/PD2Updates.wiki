@@ -1,5 +1,5 @@
 V1.8.9
-Switched assets to SuperBLT loading which should increase Linux compatibility
+* Switched assets to SuperBLT loading which should increase Linux compatibility
 
 V1.8.8
 * Maybe fixed a damage popup crash
