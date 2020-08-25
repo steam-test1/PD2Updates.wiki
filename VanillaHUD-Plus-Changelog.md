@@ -1,6 +1,6 @@
 V1.9
 * Fixed missing textures path
-* Added Beardlib assets loading for Linux users (delete the supermod.xml)
+* Added Beardlib assets loading for Linux users (comment out assets.xml in supermod.xml)
 
 V1.8.9
 * Switched assets to SuperBLT loading which should increase Linux compatibility
