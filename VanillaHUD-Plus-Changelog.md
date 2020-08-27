@@ -1,3 +1,10 @@
+V1.9.2
+* The enemy health circle now works on Linux
+* Added a option to prevent a crash on Linux
+
+V1.9.1
+* Fixed version error
+
 V1.9
 * Fixed missing textures path
 * Added Beardlib assets loading for Linux users (comment out assets.xml in supermod.xml)
