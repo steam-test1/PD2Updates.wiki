@@ -1,3 +1,7 @@
+V1.9.3
+* Attempt at fixing own minions option not working
+* Fixed Underdog Aced glow not working
+
 V1.9.2
 * The enemy health circle now works on Linux
 * Added a option to prevent a crash on Linux
