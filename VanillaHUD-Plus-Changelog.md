@@ -1,3 +1,7 @@
+V1.9.4
+* IreNFist Breaching Rounds are no longer hidden
+* Added localization for the replace Jokers option
+
 V1.9.3
 * Attempt at fixing own minions option not working
 * Fixed Underdog Aced glow not working
