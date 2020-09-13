@@ -1,3 +1,6 @@
+V1.9.5
+* Fixed a crash with own minions option
+
 V1.9.4
 * IreNFist Breaching Rounds are no longer hidden
 * Added localization for the replace Jokers option
