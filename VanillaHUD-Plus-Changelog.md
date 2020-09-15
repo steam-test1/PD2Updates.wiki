@@ -1,3 +1,10 @@
+V1.9.6
+* Added a option to disable the ghost symbol on silent weapons
+* Added a option for changing the scale of WolfHUD damage popups and increased the scale
+* Added Buy All Assets dialog to no confirm option
+* Updated and re-enabled unseen strike buff
+* Reset damage popup options
+
 V1.9.5
 * Fixed a crash with own minions option
 
