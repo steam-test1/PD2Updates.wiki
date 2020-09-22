@@ -1,3 +1,7 @@
+r5
+* Added a slider to control the alpha of the damage feedback
+* Lowered the default damage effect by 50%
+
 r4
 * Added damage feedback when taking damage and in bleedout
 * Fixed last down color not resetting when restoring downs
