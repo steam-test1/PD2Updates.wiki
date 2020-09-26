@@ -1,3 +1,6 @@
+r5.2
+* Attempt at fixing damage effect happening without been damage
+
 r5.1
 * Fixed the downed red effect not disappearing after the duration
 
