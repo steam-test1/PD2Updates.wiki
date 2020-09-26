@@ -1,3 +1,6 @@
+r5.1
+* Fixed the downed red effect not disappearing after the duration
+
 r5
 * Added a slider to control the alpha of the damage feedback
 * Lowered the default damage effect by 50%
