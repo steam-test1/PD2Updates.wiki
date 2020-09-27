@@ -1,3 +1,6 @@
+r5.3
+* Fixed explosion damage effect applying when not being hit
+
 r5.2
 * Attempt at fixing damage effect happening without been damage
 
