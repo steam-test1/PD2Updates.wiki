@@ -1,3 +1,7 @@
+V1.9.8
+* Attempt at fixing Tag Team healing bug
+* Actually added Buy All Assets dialog to no confirm option
+
 V1.9.7
 * Improved compatibility with game overhauls mods like Restoration Mod, Crackdown (Kill Counter, Enemy Health, Damage Popups now work with the mentioned mods)
 * Fixed lust for life perk buff not working
