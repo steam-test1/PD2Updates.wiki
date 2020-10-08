@@ -1,3 +1,6 @@
+V1.9.8.1
+* Renamed confirm dialogs option
+
 V1.9.8
 * Attempt at fixing Tag Team healing bug
 * Actually added Buy All Assets dialog to no confirm option
