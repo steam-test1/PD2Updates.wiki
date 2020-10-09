@@ -1,5 +1,6 @@
 V1.9.8.2
 * Custom Tab Names increased support up to 60 pages
+
 V1.9.8.1
 * Renamed confirm dialogs option
 
