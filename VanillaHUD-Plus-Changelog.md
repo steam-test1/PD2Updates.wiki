@@ -1,5 +1,5 @@
 V1.9.8.3
-Fixed reload and melee interaction getting stuck on screen
+* Fixed reload and melee interaction getting stuck on screen
 
 V1.9.8.2
 * Custom Tab Names increased support up to 60 pages
