@@ -1,3 +1,6 @@
+V1.9.8.4
+* Re added Russian localization (Needs someone to translate the remaining strings)
+
 V1.9.8.3
 * Fixed reload and melee interaction getting stuck on screen
 
