@@ -1,3 +1,6 @@
+V1.8.8.6
+* Should fix a crash caused by the previous update
+
 V1.9.8.5
 * Hopefully fixed a custody crash
 
