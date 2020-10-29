@@ -1,3 +1,6 @@
+V1.9.8.5
+* Hopefully fixed a custody crash
+
 V1.9.8.4
 * Re added Russian localization (Needs someone to translate the remaining strings)
 
