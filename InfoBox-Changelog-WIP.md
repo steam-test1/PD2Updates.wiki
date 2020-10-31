@@ -1,0 +1,7 @@
+r10
+* Added auto updates
+* Changed the name of the mod to InfoBox
+* Redid the timers code (based on HoxHUD P4.1)
+* Added camera loop timer
+* Added scale to the info boxes
+* The timers are now on the left, but they can be moved
