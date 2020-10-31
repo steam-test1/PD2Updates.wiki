@@ -6,3 +6,4 @@ r10
 * Added scale to the info boxes
 * The timers are now on the left, but they can be moved
 * Reset the options and changed some default options
+* Fixed duplicate timers on certain maps
