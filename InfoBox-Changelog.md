@@ -5,3 +5,4 @@ r10
 * Added camera loop timer
 * Added scale to the info boxes
 * The timers are now on the left, but they can be moved
+* Reset the options and changed some default options
