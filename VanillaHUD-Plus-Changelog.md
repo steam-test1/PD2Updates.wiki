@@ -1,3 +1,6 @@
+V1.9.8.7
+* Fixed unseen strike buff by M4RC3LUS
+
 V1.8.8.6
 * Should fix a crash caused by the previous update
 
