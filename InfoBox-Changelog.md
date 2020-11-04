@@ -1,3 +1,7 @@
+r10.1
+* Fixed ECM crash
+* Fixed ECM timer not been visible with the option on
+
 r10
 * Added auto updates
 * Changed the name of the mod to InfoBox
