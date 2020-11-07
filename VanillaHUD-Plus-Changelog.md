@@ -1,3 +1,7 @@
+V1.9.8.8
+* Removed the ! from killed enemies
+* Fixed HUDList crash
+
 V1.9.8.7
 * Fixed unseen strike buff by M4RC3LUS
 
