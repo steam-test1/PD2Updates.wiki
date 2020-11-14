@@ -1,3 +1,7 @@
+V1.9.8.9
+* Updated HUDList function to prevent crash
+* Added new security guard from the latest heist
+
 V1.9.8.8
 * Removed the ! from killed enemies
 * Fixed HUDList crash
