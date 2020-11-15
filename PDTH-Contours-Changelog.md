@@ -1,3 +1,6 @@
+r5.4
+* After more feedback lowered the damage effect from 50% to 25% and shorten the duration
+
 r5.3
 * Fixed explosion damage effect applying when not being hit
 
