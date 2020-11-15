@@ -1,3 +1,6 @@
+V1.9.9.1
+* Fixed a crash when not using PDTH HUD
+
 V1.9.9
 * Fixed the position of the chat box when using PDTH HUD
 * Added Chinese localization by 啊这
