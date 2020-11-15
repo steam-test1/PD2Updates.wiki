@@ -1,3 +1,8 @@
+V1.9.9.2
+
+**The updated instructions are 200 for Restoration Mod/HUD and 132 for PDTH HUD**
+* Removed PDTH HUD detection for custom chat (You can now set it in the options menu)
+
 V1.9.9.1
 * Fixed a crash when not using PDTH HUD
 
