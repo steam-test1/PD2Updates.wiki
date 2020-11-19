@@ -1,3 +1,6 @@
+V1.9.9.4
+Added Japanese translation by inestraf
+
 V1.9.9.3
 * Fixed Burst Fire compatibility with PDTH HUD U200 p4
 
