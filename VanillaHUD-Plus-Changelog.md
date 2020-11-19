@@ -1,3 +1,6 @@
+V1.9.9.3
+* Fixed Burst Fire compatibility with PDTH HUD U200 p4
+
 V1.9.9.2
 
 **The updated instructions are 200 for Restoration Mod/HUD and 132 for PDTH HUD**
