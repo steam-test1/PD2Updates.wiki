@@ -1,3 +1,6 @@
+r10.2
+* Potential fix for digitalgui crash
+
 r10.1
 * Fixed ECM crash
 * Fixed ECM timer not been visible with the option on
