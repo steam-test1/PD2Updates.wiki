@@ -1,3 +1,6 @@
+V1.9.9.5.1
+* Added Japanese to the mod language selector
+
 V1.9.9.5
 * Added missing strings to other languages
 * Added sanity checks that may fixed a crash
