@@ -1,3 +1,7 @@
+V1.9.9.5
+* Added missing strings to other languages
+* Added sanity checks that may fixed a crash
+
 V1.9.9.4
 * Added Japanese translation by inestraf
 
