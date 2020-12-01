@@ -1,3 +1,6 @@
+V1.9.9.5.2
+* Halved the minimum offsets for HUDList
+
 V1.9.9.5.1
 * Added Japanese to the mod language selector
 
