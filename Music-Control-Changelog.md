@@ -1,3 +1,5 @@
+r6
+* Fixed music shuffle per wave not working
 r5
 * Fixed the quick menu not showing
 * Removed broken links from quick menu
