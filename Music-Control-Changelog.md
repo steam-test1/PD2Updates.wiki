@@ -1,5 +1,5 @@
 r6.1
-Reverted fix
+* Reverted fix
 
 r6
 * Fixed music shuffle per wave not working
