@@ -1,6 +1,6 @@
 r6.2
-Fixed music shuffle per wave not working
-Should fix random crashing on some heists
+* Fixed music shuffle per wave not working
+* Should fix random crashing on some heists
 
 r6.1
 * Reverted fix
