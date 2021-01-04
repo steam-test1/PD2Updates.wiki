@@ -1,3 +1,8 @@
+r6.3
+* Removed the music rename feature from the menu (You can still rename tracks by editing mods/saves/songs.txt)
+* Moved songs.txt to the saves folder
+* Hopefully fixed the random crashing
+
 r6.2
 * Fixed music shuffle per wave not working
 * Should fix random crashing on some heists
