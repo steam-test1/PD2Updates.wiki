@@ -1,4 +1,4 @@
-r6.3
+r6.4
 * Fixed not been able to switch to custom playlists
 
 r6.3
