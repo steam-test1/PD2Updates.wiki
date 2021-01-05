@@ -1,4 +1,7 @@
 r6.3
+* Fixed not been able to switch to custom playlists
+
+r6.3
 * Removed the music rename feature from the menu (You can still rename tracks by editing mods/saves/songs.txt)
 * Moved songs.txt to the saves folder
 * Hopefully fixed the random crashing
