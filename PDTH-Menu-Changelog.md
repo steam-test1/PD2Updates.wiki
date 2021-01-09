@@ -5,4 +5,5 @@ V8
 * Fixed the Buy Al Assets button not showing
 * Fixed controller not been able to navigate the second row of assets
 * Fixed level upgrades icons and text been cut off in the endscreen
-* Fixed lootstagegui
+* Fixed lootscreengui
+* Added remaining heister potraits (Credit White3Designer and d¡ve_boмber)
