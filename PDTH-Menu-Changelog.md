@@ -1,3 +1,8 @@
-V7
+V8
+* Added auto updates
+* The mod now requires Beardlib, this will allow for faster updates and lots more customization and fixes
+* Moved the assets to the mods folder
 * Fixed the Buy Al Assets button not showing
 * Fixed controller not been able to navigate the second row of assets
+* Fixed level upgrades icons and text been cut off in the endscreen
+* Fixed lootstagegui
