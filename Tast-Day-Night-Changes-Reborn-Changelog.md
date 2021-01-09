@@ -1,3 +1,7 @@
+V2.3
+* Fixed crash related to the remove fog from random option
+* Also fixed fog free option not excluding fog
+
 V2.2
 * Added setting to disable too dark or foggy environments from the random selection
 
