@@ -1,3 +1,12 @@
+V2
+Lowered minimum HUDList offsets to 0
+Fixed HUDList offsets resetting visually after restarting a heist
+Added health and armor as numbers
+Added potential XP circle to TabStats
+Added hide health and armor circles (Requires health and armor as numbers to be enabled)
+Updated real names weapons
+Increased the Tabstats skills loadout text
+
 V1.9.9.5.2
 * Halved the minimum offsets for HUDList
 
