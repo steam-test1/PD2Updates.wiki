@@ -1,3 +1,6 @@
+V2.0.1
+* Fixed some perk deck abilities from showing
+
 V2
 * Lowered minimum HUDList offsets to 0
 * Fixed HUDList offsets resetting visually after restarting a heist
