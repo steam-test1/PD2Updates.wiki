@@ -1,3 +1,6 @@
+V2.4
+* You can now change the environment without restarting the level
+
 V2.3
 * Fixed crash related to the remove fog from random option
 * Also fixed fog free option not excluding fog
