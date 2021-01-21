@@ -1,3 +1,7 @@
+V2.4.1
+* Fixed environments not saving after restarts
+* Fixed default option not working
+
 V2.4
 * You can now change the environment without restarting the level
 
