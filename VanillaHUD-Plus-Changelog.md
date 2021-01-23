@@ -1,3 +1,9 @@
+V2.1
+Fixed buff list offsets problems
+Added Fast.Net Standalone Continued (Beardlib not needed)
+Buff list no longer overlaps the subtitles
+Updated Japanese localization
+
 V2.0.1
 * Fixed some perk deck abilities from showing
 
