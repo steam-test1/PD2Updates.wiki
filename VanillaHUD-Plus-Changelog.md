@@ -1,3 +1,6 @@
+V2.1.1
+* Added missing localization for Fast.Net 
+
 V2.1
 * Fixed buff list offsets problems
 * Added Fast.Net Standalone Continued (Beardlib not needed)
