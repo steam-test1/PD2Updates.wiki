@@ -1,3 +1,6 @@
+V2.1.2
+* Replaced the potential xp with the potential levels gained in the tab menu
+
 V2.1.1
 * Added missing localization for Fast.Net 
 
