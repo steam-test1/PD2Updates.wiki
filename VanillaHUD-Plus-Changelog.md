@@ -1,3 +1,7 @@
+V2.1.3
+* Fixed a crash with Sora HUD
+* Added back the icon to the assault and casing panel when using the center assault option
+
 V2.1.2
 * Replaced the potential xp with the potential levels gained in the tab menu
 
