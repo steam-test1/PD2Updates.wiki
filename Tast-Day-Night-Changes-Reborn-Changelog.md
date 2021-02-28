@@ -1,3 +1,8 @@
+V2.5
+* Removed the remove fog from random environments options
+* You can now choose which environments you want to include in the random list
+* The options have been reset, but this will make it easy to update in the future
+
 V2.4.1
 * Fixed environments not saving after restarts
 * Fixed default option not working
