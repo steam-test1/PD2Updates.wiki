@@ -1,3 +1,8 @@
+V2.5.1
+* Fixed environments not applying when set from other than the level
+* Hopefully fixed the bug where changing other levels environments changes the current environment
+* Fixed environments not loading without going to the pause menu everytime
+
 V2.5
 * Removed the remove fog from random environments options
 * You can now choose which environments you want to include in the random list
