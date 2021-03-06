@@ -1,3 +1,6 @@
+V2.1.4
+* Should fix the right or left hudlist resetting on restarts
+
 V2.1.3
 * Fixed a crash with Sora HUD
 * Added back the icon to the assault and casing panel when using the center assault option
