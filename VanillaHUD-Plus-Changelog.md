@@ -1,3 +1,7 @@
+V2.1.5
+* Added an option to disable custom inventory names
+* Player with the most damage will now show when tabstats are disabled
+
 V2.1.4
 * Should fix the right or left hudlist resetting on restarts
 
