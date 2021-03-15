@@ -1,3 +1,10 @@
+r7
+* Fixed missing localization and JSON errors
+* Fixed debug and text display showing error instead of stage and song
+* Prevented the music locked and custom playlist overlapping in the tab menu
+* Fixed music shuffle not working
+* Songs list now saves in the mod saves folder
+
 r6.4
 * Fixed not been able to switch to custom playlists
 
