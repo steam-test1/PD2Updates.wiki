@@ -1,3 +1,6 @@
+V2.1.6
+* Hopefully fixed stamina nil method crash
+
 V2.1.5
 * Added an option to disable custom inventory names
 * Player with the most damage will now show when tabstats are disabled
