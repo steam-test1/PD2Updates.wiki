@@ -1,3 +1,8 @@
+V2.1.7
+* Updated real weapons names
+* Added triads to HUDList and enemy healthbar
+* Removed broken WolfHUD damage popups (Use the standalone https://modworkshop.net/mod/28610 )
+
 V2.1.6
 * Hopefully fixed stamina nil method crash
 
