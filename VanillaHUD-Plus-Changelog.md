@@ -1,3 +1,6 @@
+V2.1.7.1
+* Fixed Tweakdata error and localization error
+
 V2.1.7
 * Updated real weapons names
 * Added triads to HUDList and enemy healthbar
