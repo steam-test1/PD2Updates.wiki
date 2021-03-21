@@ -1,3 +1,7 @@
+V2.1.7.2
+* Another attempt at fixing the stamina crash (If you still crash listing your other mods will help as it's likely a mod conflict)
+* Fixed melee interaction getting stuck (The timer may still get stuck with certain HUD's)
+
 V2.1.7.1
 * Fixed Tweakdata error and localization error
 
