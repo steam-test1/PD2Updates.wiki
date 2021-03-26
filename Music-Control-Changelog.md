@@ -1,3 +1,6 @@
+r7.1
+* Fixed music rename songs feature not working
+
 r7
 * Fixed missing localization and JSON errors
 * Fixed debug and text display showing error instead of stage and song
