@@ -1,3 +1,6 @@
+V2.1.7.4
+* Should fix issues with Burst Fire
+
 V2.1.7.3
 * Added missing items and loot to HUDList
 * Added Portuguese localization by gabsF
