@@ -1,3 +1,6 @@
+V2.1.7.6
+* Fixed an issue with the previous update
+
 V2.1.7.5
 * Fixed kill counter reporting double kills
 * Improved kill counter compatibility with overhauls
