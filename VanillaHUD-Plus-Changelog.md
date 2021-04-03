@@ -1,3 +1,8 @@
+V2.1.7.5
+* Fixed kill counter reporting double kills
+* Improved kill counter compatibility with overhauls
+* Fixed TabStats reporting double the damage
+
 V2.1.7.4
 * Should fix issues with Burst Fire
 
