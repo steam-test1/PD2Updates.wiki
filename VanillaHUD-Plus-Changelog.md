@@ -1,3 +1,12 @@
+V2.1.7.7
+* Enabled Portuguese translation
+* Fixed missing Japanese string on other localization's
+* Fixed MUI vehicle label crash
+* Fixed endscreen crash when TabStats was disabled
+* Added an option to hide Fast.Net from the main menu
+* Added an option to disable [key] to interact text
+* Fixed a crash with ultra widescreen mod
+
 V2.1.7.6
 * Fixed an issue with the previous update
 
