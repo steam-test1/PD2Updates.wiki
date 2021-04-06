@@ -1,3 +1,6 @@
+V2.1.8
+* Added sanity checks to hopefully the damage popup crash 
+
 V2.1.7.9
 * Hopefully fixed a damage popup crash
 
