@@ -1,3 +1,9 @@
+V2.1.7.8
+* Fixed TabStats crash
+* Fixed issues relating to Update 205
+* Improved kill and damage counters compatibility with Restoration Mod, Hyper Heisting and CrackDown
+* Changed Real Ammo to only affect the main player not teammates 
+
 V2.1.7.7
 * Enabled Portuguese translation
 * Fixed missing Japanese string on other localization's
