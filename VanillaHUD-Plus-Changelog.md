@@ -1,3 +1,6 @@
+V2.1.7.9
+* Hopefully fixed a damage popup crash
+
 V2.1.7.8
 * Fixed TabStats crash
 * Fixed issues relating to Update 205
