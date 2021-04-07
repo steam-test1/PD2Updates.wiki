@@ -1,3 +1,7 @@
+V2.1.8.1
+* Fixed the kill and damage counters not working
+* Damage Popups now show the correct amount of damage
+
 V2.1.8
 * Added sanity checks to hopefully the damage popup crash 
 
