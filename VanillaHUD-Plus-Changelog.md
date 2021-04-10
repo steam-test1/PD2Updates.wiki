@@ -1,3 +1,7 @@
+V2.1.8.2
+* Fixed Fast.Net localization saying hide instead of show
+* Fixed real ammo not working
+
 V2.1.8.1
 * Fixed the kill and damage counters not working
 * Damage Popups now show the correct amount of damage
