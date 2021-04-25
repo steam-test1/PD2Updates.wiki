@@ -1,3 +1,9 @@
+V2.1.8.3
+* Improved Linux compatibility
+* Removed sensitivity menu options overrides
+* Added options to hide the health bar and kill counter in HUDList
+* Updated Portuguese localization
+
 V2.1.8.2
 * Fixed Fast.Net localization saying hide instead of show
 * Fixed real ammo not working
