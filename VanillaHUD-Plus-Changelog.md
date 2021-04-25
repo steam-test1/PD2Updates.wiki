@@ -1,3 +1,6 @@
+V2.1.8.3.1
+* Fixed a bug with the last update
+
 V2.1.8.3
 * Improved Linux compatibility
 * Removed sensitivity menu options overrides
