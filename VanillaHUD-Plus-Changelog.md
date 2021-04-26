@@ -1,3 +1,6 @@
+V2.1.8.3.3
+* Fixed damage popups crashing on a kill with a throwable
+
 V2.1.8.3.2
 * Fixed damage popups not working with throwables
 
