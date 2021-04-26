@@ -1,3 +1,6 @@
+V2.1.8.3.2
+* Fixed damage popups not working with throwables
+
 V2.1.8.3.1
 * Fixed a bug with the last update
 
