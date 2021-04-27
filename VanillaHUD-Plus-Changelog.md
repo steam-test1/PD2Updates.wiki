@@ -1,3 +1,9 @@
+V2.1.8.3.4
+* Improved Linux compatibility
+* Fixed missing textures when not using BeardLib
+* Fixed headshots not triggering with throwables
+* Fixed a damage popup crash when using Fading Contours mod
+
 V2.1.8.3.3
 * Fixed damage popups crashing on a kill with a throwable
 
