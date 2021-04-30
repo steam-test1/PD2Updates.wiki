@@ -1,3 +1,6 @@
+V2.6
+* Fixed some issues
+
 V2.5
 * Re added Restoration Mod support
 * Improved the code to prevent future crashes
