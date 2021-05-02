@@ -1,3 +1,7 @@
+V2.1.8.3.5
+* Fixed sensitivity sliders steps been too high
+* Fixed missing blue tick texture for pacified civs
+
 V2.1.8.3.4
 * Improved Linux compatibility
 * Fixed missing textures when not using BeardLib
