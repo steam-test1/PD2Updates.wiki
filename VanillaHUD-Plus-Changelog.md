@@ -1,3 +1,6 @@
+V2.1.8.3.6
+* Renamed a file to fix crash on Linux (The mod should now work fully on Linux)
+
 V2.1.8.3.5
 * Fixed sensitivity sliders steps been too high
 * Fixed missing blue tick texture for pacified civs
