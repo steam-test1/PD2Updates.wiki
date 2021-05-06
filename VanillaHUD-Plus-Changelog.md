@@ -1,3 +1,6 @@
+V2.1.8.3.7
+* Added Spanish translation by cristianux
+
 V2.1.8.3.6
 * Renamed a file to fix crash on Linux (The mod should now work fully on Linux)
 
