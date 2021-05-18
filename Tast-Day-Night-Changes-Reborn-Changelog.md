@@ -1,3 +1,6 @@
+V2.5.2
+* Fixed an issue with the override all setting not resetting when set to default
+
 V2.5.1
 * Fixed environments not applying when set from other than the level
 * Hopefully fixed the bug where changing other levels environments changes the current environment
