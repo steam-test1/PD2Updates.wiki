@@ -1,3 +1,7 @@
+V2.1.8.3.8
+* Fixed Chinese localization not showing
+* Updated Spanish localization
+ 
 V2.1.8.3.7
 * Added Spanish translation by cristianux
 
