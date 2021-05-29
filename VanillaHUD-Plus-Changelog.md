@@ -1,3 +1,12 @@
+V2.2
+* Updated Portuguese localization
+* Updated Japanese localization
+* No longer shows skulls in Holdout mode, instead it displays the wave number
+* Disabled VanillaHUD Plus's joining dialog, when Void UI's is active
+* Attempt at fixing double damage popup numbers
+* Disabled Jokers using peer color contour by default
+* Fixed TabStats displaying double damage
+
 V2.1.8.3.8
 * Fixed Chinese localization not showing
 * Updated Spanish localization
