@@ -1,3 +1,6 @@
+V2.2.1
+* Should fix crash when Void UI is not installed
+
 V2.2
 * Updated Portuguese localization
 * Updated Japanese localization
