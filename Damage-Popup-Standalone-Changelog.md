@@ -1,3 +1,6 @@
+V2.7
+* Fixed double damage bug
+
 V2.6
 * Fixed some issues
 
