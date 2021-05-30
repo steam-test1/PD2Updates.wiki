@@ -1,3 +1,6 @@
+V2.2.2
+* Removed Void UI's joining dialog detection code
+
 V2.2.1
 * Should fix crash when Void UI is not installed
 
