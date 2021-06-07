@@ -1,3 +1,14 @@
+V1
+* Updated to the new SuperBLT loading that no longer requires the PDMOD to be installed
+* No longer requires BeardLib
+* All color grading should work correctly
+* The concussion and flashbang effect now display correctly
+* The rain ripples now show
+* AO, AA and DOF should work now
+* Night vision is now visible
+* Environmental blurring now shows
+* Fixed the skybox getting messed up
+
 r5.4
 * After more feedback lowered the damage effect from 50% to 25% and shorten the duration
 
