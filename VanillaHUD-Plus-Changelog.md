@@ -1,3 +1,7 @@
+V2.2.3
+* Added burst fire support for WolfHUD's CustomHUD Standalone
+* Applied pull request from slowthgt which fixes issues with the timers getting stuck on Dragon Heist
+
 V2.2.2
 * Removed Void UI's joining dialog detection code
 
