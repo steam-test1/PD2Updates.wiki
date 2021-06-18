@@ -1,3 +1,7 @@
+V2.2.3.1
+* Fixed Create Empty Lobby menu position
+* Attempt at fixing tagged team player not receiving gained health
+
 V2.2.3
 * Added burst fire support for WolfHUD's CustomHUD Standalone
 * Applied pull request from slowthgt which fixes issues with the timers getting stuck on Dragon Heist
