@@ -1,3 +1,7 @@
+V1.1
+* Tweaked the contours to be a little bit thicker
+* May fix the certain colors contours displaying differently
+
 V1
 * Updated to the new SuperBLT loading that no longer requires the PDMOD to be installed
 * No longer requires BeardLib
