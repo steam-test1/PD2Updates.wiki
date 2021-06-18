@@ -1,3 +1,6 @@
+V8.1
+* Fixed main menu items sizes
+
 V8
 * Added auto updates
 * The mod now requires Beardlib, this will allow for faster updates and lots more customization and fixes
