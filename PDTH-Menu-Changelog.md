@@ -1,3 +1,6 @@
+V8.2
+* Fixed incorrect texture in the card selection phase
+
 V8.1
 * Fixed main menu items sizes
 
