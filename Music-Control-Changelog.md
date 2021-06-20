@@ -1,3 +1,7 @@
+r7.2 Upcoming
+* When switching tracks the correct stage will now play instead of just assault
+
+
 r7.1
 * Fixed music rename songs feature not working
 
