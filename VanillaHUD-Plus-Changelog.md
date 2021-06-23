@@ -1,3 +1,6 @@
+V2.2.3.2
+* Disabled tag team HUDList tracker, will fix in a future update
+
 V2.2.3.1
 * Fixed Create Empty Lobby menu position
 * Attempt at fixing tagged team player not receiving gained health
