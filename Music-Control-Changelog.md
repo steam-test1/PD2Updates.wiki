@@ -1,3 +1,6 @@
+r7.4
+* Fixed not been able to play heist music in menus
+
 r7.3
 * Changed how switching tracks is handled, the Locked Music Event option will now follow the previous updates change
 * So you need to enable that option for the correct stage detection to work
