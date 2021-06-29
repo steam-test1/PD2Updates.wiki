@@ -1,3 +1,7 @@
+V2.2.3.3
+* Attempt 2 at fixing tagged team player not receiving gained health
+* May fix Sicario's Twitch dodge stuck at 20%
+
 V2.2.3.2
 * Disabled tag team HUDList tracker, will fix in a future update
 
