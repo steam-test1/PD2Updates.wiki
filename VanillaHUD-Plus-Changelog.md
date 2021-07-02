@@ -1,3 +1,8 @@
+V2.2.3.4
+* Fixed Sicario's Twitch dodge stuck at 20% by Sprite
+* Fixed Driving HUD not showing vehicle image and name
+* Fixed jokers kill counter showing double kills
+
 V2.2.3.3
 * Attempt 2 at fixing tagged team player not receiving gained health
 * May fix Sicario's Twitch dodge stuck at 20%
