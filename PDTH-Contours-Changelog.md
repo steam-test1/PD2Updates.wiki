@@ -1,6 +1,6 @@
 V1.2
 * Actually fixed medic and high value targets contours not displaying properly
-* This also fixing contours like equipment and bags of a certain color
+* This also fixing contours like equipment and bags of certain colors
 
 V1.1
 * Tweaked the contours to be a little bit thicker
