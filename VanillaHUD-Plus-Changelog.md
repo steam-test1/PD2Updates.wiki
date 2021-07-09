@@ -1,3 +1,6 @@
+V2.2.3.5
+* Disabled the health and armor as numbers option (Use Health and Armor As Numbers standalone instead)
+
 V2.2.3.4
 * Fixed Sicario's Twitch dodge stuck at 20% by Sprite
 * Fixed Driving HUD not showing vehicle image and name
