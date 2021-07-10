@@ -1,5 +1,10 @@
+V2.2.3.6
+* Disabled broken flashlight color changer
+* Fixed masking up missing texture with HUDList enabled
+* Fixed incompatibility with Health and Armor As Numbers standalone
+
 V2.2.3.5
-* Disabled the health and armor as numbers option (Use Health and Armor As Numbers standalone instead)
+* Disabled the health and armor as numbers option (Use Health and Armor As Numbers Standalone instead)
 
 V2.2.3.4
 * Fixed Sicario's Twitch dodge stuck at 20% by Sprite
