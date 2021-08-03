@@ -1,4 +1,4 @@
-V2.2.3.7 next release
+V2.2.3.7
 * Fixed team_buffs crashes
 * Fixed HUDList crash
 * Fixed Colorized CrimeNet not working
