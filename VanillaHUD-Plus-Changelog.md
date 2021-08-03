@@ -1,3 +1,9 @@
+V2.2.3.7 next release
+* Fixed team_buffs crashes
+* Fixed HUDList crash
+* Fixed Colorized CrimeNet not working
+* Fixed subtitles moving when adjusting the buffs list
+
 V2.2.3.6
 * Disabled broken flashlight color changer
 * Fixed masking up missing texture with HUDList enabled
