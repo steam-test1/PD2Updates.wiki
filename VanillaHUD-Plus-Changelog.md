@@ -1,3 +1,6 @@
+V2.2.3.7.1
+* Fixed double jokers kills again
+
 V2.2.3.7
 * Fixed team_buffs crashes
 * Fixed HUDList crash
