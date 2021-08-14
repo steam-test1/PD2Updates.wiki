@@ -1,3 +1,6 @@
+V2.5.4
+* Actually fixed environment applying to other levels
+
 V2.5.3
 * Fixed environment applying to all levels when changed ingame
 
