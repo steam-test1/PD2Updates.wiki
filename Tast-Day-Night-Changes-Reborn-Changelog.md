@@ -1,3 +1,6 @@
+V2.5.3
+* Fixed environment applying to all levels when changed ingame
+
 V2.5.2
 * Fixed an issue with the override all setting not resetting when set to default
 
