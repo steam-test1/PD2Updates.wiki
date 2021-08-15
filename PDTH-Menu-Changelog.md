@@ -1,3 +1,7 @@
+V8,3
+* Added Big Lobby support
+* Attempt at fixing the missionbriefinggui stack overflow crash
+
 V8.2
 * Fixed incorrect texture in the card selection phase
 
