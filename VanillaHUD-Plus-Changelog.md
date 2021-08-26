@@ -1,6 +1,6 @@
 V3.0.1
 * Fixed settings not changing if you have a existing WolfHUD or VanillaHUD Plus save file
-* Fixed real ammo option not following it's setting
+* Fixed real ammo option not with vanilla extras (CustomHUD fix will come later)
 
 V3
 * Added WolfHUD's CustomHUD and Enhanced Objectives adjusted for the HUD (Off by default)
