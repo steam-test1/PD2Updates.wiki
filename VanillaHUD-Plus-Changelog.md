@@ -1,3 +1,18 @@
+V3
+* Added WolfHUD's CustomHUD and Enhanced Objectives adjusted for the HUD (Off by default)
+* Added back WolfHUD's damage popups
+* Fixed Fast.NET log error
+* Added an option to make the HUDList boxes the style of Payday 2
+* Added option to disable the transparency (blend mode) of WolfHUD's CustomHUD
+* May fix a tabstats crash when terminating a contract
+* Updated real weaqpon names
+* Split the inventory tweaks menu into two submenus to make it more organized
+* Improved the menus options of features like damage popups
+* Added some that could fix somes things getting stuck
+* Most of your settings from WolfHUD will now be imported and merged into a new saves file
+* Added back Rich Presence and made it support all current and future heists including custom heists
+* If you have used WolfHUD and never VanillaHUD Plus you will have the WolfHUD version of some features like damage popup, healthbar instead
+
 V2.2.3.7.1
 * Fixed double jokers kills again
 
