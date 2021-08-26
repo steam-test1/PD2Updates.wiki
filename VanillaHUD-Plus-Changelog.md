@@ -1,3 +1,6 @@
+V3.0.1
+* Fixed settings not changing if you have a existing WolfHUD or VanillaHUD Plus save file
+
 V3
 * Added WolfHUD's CustomHUD and Enhanced Objectives adjusted for the HUD (Off by default)
 * Added back WolfHUD's damage popups
