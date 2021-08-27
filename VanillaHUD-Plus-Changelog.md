@@ -1,3 +1,8 @@
+V3.0.2
+* Disabled Rich Presence when you have Rich Presence Ultimate installed
+* Fixed real ammo option not working with CustomHUD
+* Hide left list progress bar when pd2 style boxes is enabled
+
 V3.0.1
 * Fixed settings not changing if you have a existing WolfHUD or VanillaHUD Plus save file
 * Fixed real ammo option not with vanilla extras (CustomHUD fix will come later)
