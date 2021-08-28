@@ -1,3 +1,10 @@
+V3.0.3
+* Fixed a crash with stamina circle
+* Fixed kill and downs counter options not showing if CustomHUD is enabled
+* Fixed AI Color not showing if Vanilla Extras is enabled
+* Fixed team Damage Popup always showing as blue
+* Fixed some options not showing
+ 
 V3.0.2
 * Disabled Rich Presence when you have Rich Presence Ultimate installed
 * Fixed real ammo option not working with CustomHUD
