@@ -1,3 +1,9 @@
+V3.0.4
+* Added custom waypoint scale
+* Converted the job heat options to show the percentage instead
+* Now displays armor regen perk timer
+* Updated Portuguese localization
+
 V3.0.3
 * Fixed a crash with stamina circle
 * Fixed kill and downs counter options not showing if CustomHUD is enabled
