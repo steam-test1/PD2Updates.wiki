@@ -1,3 +1,7 @@
+V1.3
+* Fixed contours merging into each other
+* Added support for Contour Style Selector
+
 V1.2
 * Actually fixed medic and high value targets contours not displaying properly
 * This also fixing contours like equipment and bags of certain colors
