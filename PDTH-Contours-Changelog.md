@@ -1,3 +1,6 @@
+V1.32
+* Fixed an error in the log if you don't have Contour Style Selector installed
+
 V1.31
 * Fixed Contour Style Selector compatibility not always adding the PDTH style option
 
