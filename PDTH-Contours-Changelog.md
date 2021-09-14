@@ -1,5 +1,6 @@
 V1.31
 * Fixed Contour Style Selector compatibility not always adding the PDTH style option
+
 V1.3
 * Fixed contours merging into each other
 * Added support for Contour Style Selector
