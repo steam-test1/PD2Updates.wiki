@@ -1,3 +1,6 @@
+V8.4
+Should fix blackmarketgui crash
+
 V8,3
 * Added Big Lobby support
 * Attempt at fixing the missionbriefinggui stack overflow crash
