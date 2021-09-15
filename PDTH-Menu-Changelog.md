@@ -1,5 +1,5 @@
 V8.4
-Should fix blackmarketgui crash
+* Should fix blackmarketgui crash
 
 V8,3
 * Added Big Lobby support
