@@ -1,3 +1,7 @@
+V8.41
+* Fixed not been able to buy all assets
+* Updated the soundtrack tab in the loadouts screen
+
 V8.4
 * Should fix blackmarketgui crash
 
