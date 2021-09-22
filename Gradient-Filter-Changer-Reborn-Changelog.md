@@ -1,3 +1,6 @@
+V4.1
+* Updated the loading options code
+
 V4
 * The mod now organizes levels by contracts to make it easier to navigate
 * No longer requires Custom Color Gradings to support new custom color filters
