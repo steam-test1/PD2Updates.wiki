@@ -1,3 +1,6 @@
+V3.0.4.1
+* Removed inverted flashbang mod
+
 V3.0.4
 * Added custom waypoint scale
 * Converted the job heat options to show the percentage instead
