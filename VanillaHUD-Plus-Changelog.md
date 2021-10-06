@@ -1,3 +1,9 @@
+V3.0.4.2
+* Fixed profile preview stretching over too many profiles by almog155
+* Fixed a crash when using Holo UI's crimenet option
+* Added an option to disable create empty lobby
+* Changed the localization for the confirm prompt option
+
 V3.0.4.1
 * Removed inverted flashbang mod
 
