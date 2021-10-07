@@ -1,3 +1,6 @@
+V3.0.4.3
+* Fixed advanced profile menu not displaying properly
+
 V3.0.4.2
 * Fixed profile preview stretching over too many profiles by almog155
 * Fixed a crash when using Holo UI's crimenet option
