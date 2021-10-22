@@ -1,3 +1,6 @@
+V4.2
+* Reverted back to V4
+
 V4.1
 * Updated the loading options code
 
