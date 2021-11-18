@@ -1,3 +1,6 @@
+V3.0.4.4
+* Temp client feedback crash fix
+
 V3.0.4.3
 * Fixed advanced profile menu not displaying properly
 
