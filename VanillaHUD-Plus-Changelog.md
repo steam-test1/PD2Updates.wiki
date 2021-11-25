@@ -1,3 +1,7 @@
+V3.0.4.5
+* If you have more than 30 profiles the menu will display correctly
+* May fix a crash with Enemy Health Circle
+
 V3.0.4.4
 * Temp client feedback crash fix
 
