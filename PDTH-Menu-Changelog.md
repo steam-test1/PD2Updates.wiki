@@ -1,3 +1,6 @@
+V8.42
+* Code Cleanup Part 1 fixes auto card pick mods not working
+
 V8.41
 * Fixed not been able to buy all assets
 * Updated the soundtrack tab in the loadouts screen
