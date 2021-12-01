@@ -1,3 +1,6 @@
+V3.0.4.6
+* Fixed crash from old typo from WolfHUD
+
 V3.0.4.5
 * If you have more than 30 profiles the menu will display correctly
 * May fix a crash with Enemy Health Circle
