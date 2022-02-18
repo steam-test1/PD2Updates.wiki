@@ -1,3 +1,10 @@
+V3.0.4.7
+* Updated the downs counter to sync with other players
+* The new downs counter is now hidden when using Vanilla extras or CustomHUD HUD types
+* Re enabled flashlight options
+* Re enabled the condition icons when using Vanilla extras
+* Updated Japanese localization
+
 V3.0.4.6
 * Fixed crash from old typo from WolfHUD
 
