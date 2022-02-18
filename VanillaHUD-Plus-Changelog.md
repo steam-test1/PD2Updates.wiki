@@ -1,3 +1,6 @@
+V3.0.4.7.2
+* Fixed calling an old function in CustomHUD
+
 V3.0.4.7.1
 * Fixed calling an old function in VanillaHUD.lua
 
