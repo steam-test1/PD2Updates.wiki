@@ -1,3 +1,6 @@
+V3.0.4.7.1
+* Fixed calling an old function in VanillaHUD.lua
+
 V3.0.4.7
 * Updated the downs counter to sync with other players
 * The new downs counter is now hidden when using Vanilla extras or CustomHUD HUD types
