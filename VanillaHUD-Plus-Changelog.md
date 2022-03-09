@@ -1,3 +1,6 @@
+V3.0.4.7.3
+* Hotfixed crashing when taking damage from the boss in the latest heist
+
 V3.0.4.7.2
 * Fixed calling an old function in CustomHUD
 
