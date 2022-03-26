@@ -7,7 +7,7 @@ V3.1
 * Added German localization by cyberphobie
 * Updated other localizations
 * Added support for multilasers gadget
-* Fixed auto laser not applying to secondary weapons
+* Fixed auto laser not turning on without switching weapons
 * Added triad boss to the enemy healthbar
 * Added green color to show max ammo to Vanilla Extras
 * Fixed scaling not applying on some panels for Vanilla Extras
