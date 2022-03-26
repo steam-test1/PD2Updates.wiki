@@ -1,3 +1,7 @@
+V3.1.2
+* Fixed Custom Chat not working
+* Added an option to add a background on HUDList boxes
+
 V3.1.1
 * Fixed a crash with the down counter
 
