@@ -1,3 +1,6 @@
+V3.1.1
+* Fixed a crash with the down counter
+
 V3.1
 * Added Leech Perk Deck to HUDList
 * Re enabled player Flashlight options
