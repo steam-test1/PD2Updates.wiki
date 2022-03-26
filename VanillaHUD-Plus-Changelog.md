@@ -1,3 +1,19 @@
+V3.1
+* Added Leech Perk Deck to HUDList
+* Re enabled player Flashlight options
+* Fixed Custom Chat opening in BeardLib editor mode
+* Added ability to change the X position of Custom Chat
+* Added the ability to enable the new downcounter for players and team
+* Added German localization by cyberphobie
+* Updated other localizations
+* Added support for multilasers gadget
+* Fixed auto laser not applying to secondary weapons
+* Added triad boss to the enemy healthbar
+* Added green color to show max ammo to Vanilla Extras
+* Fixed scaling not applying on some panels for Vanilla Extras
+* Down counter for CustomHUD now syncs downs
+* Added new tracking to HUDList
+
 V3.0.4.7.3
 * Hotfixed crashing when taking damage from the boss in the latest heist
 
