@@ -1,7 +1,7 @@
 V2.5.5
 * Fixed random option not working
 * Added evening environment
-* Added darker night (Night1)
+* Added darker night environment (Night1)
 
 V2.5.4
 * Actually fixed environment applying to other levels
