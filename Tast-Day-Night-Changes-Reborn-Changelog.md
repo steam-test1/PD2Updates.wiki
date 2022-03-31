@@ -1,3 +1,7 @@
+V2.5.6
+* Fixed random option crashing
+* Added arena environment
+
 V2.5.5
 * Fixed random option not working
 * Added evening environment
