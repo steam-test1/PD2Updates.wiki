@@ -1,3 +1,8 @@
+V3.1.3
+* Removed the headshot confirm mod
+* Updated Portuguese localization
+* Increased maximum right HUDList offset to 250 to not clip with WarFrame HUD
+
 V3.1.2
 * Fixed Custom Chat not working
 * Added an option to add a background on HUDList boxes
