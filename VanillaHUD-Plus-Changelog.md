@@ -1,3 +1,6 @@
+V2.1.3.4
+* Actually updated Portuguese localization
+
 V3.1.3
 * Removed the headshot confirm mod
 * Updated Portuguese localization
