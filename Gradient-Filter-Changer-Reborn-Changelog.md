@@ -1,3 +1,11 @@
+V5
+* Options have been reset to default (Due to updating the options code)
+* The random menu has been changed from excluding to selecting what color gradings you want to be included in the random selection
+* The mod no longer crashes due to invalid color gradings
+* Fixed the mod options menu disappearing
+* Fixed too PD1: Bastard appearing in the random options menu
+* The Gensec filter now appears in the random options menu
+
 V4.2
 * Reverted back to V4
 
