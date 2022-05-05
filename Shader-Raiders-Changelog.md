@@ -1,5 +1,2 @@
-V1.1
-
-ToDo
-
-Release
+0.2
+* Public Release
