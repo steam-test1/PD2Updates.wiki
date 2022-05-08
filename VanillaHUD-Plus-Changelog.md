@@ -1,3 +1,9 @@
+V3.1.5 next
+* Added an option to hide the armor break invulnerability cooldown
+* Added an option to disable the bag value from lootbags
+* Added sanity checks maybe fix a downcounter crash
+* Added sanity check that may fix a crash with No Mutants Allowed mod
+
 V3.1.4
 * Actually updated Portuguese localization
 
