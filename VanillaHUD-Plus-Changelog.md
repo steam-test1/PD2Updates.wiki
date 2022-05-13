@@ -1,3 +1,6 @@
+V3.1.5.1
+* Fixed missing localization for the armor break debuff
+
 V3.1.5
 * Added an option to hide the armor break invulnerability cooldown
 * Added an option to disable the bag value from lootbags
