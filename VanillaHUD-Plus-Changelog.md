@@ -1,3 +1,6 @@
+V3.1.5.2
+* Added the missing weapons for the Real Weapon Names
+
 V3.1.5.1
 * Fixed missing localization for the armor break debuff
 
