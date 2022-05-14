@@ -1,3 +1,8 @@
+V2.5.7
+* Added an option to reset the random table
+* Fixed compatibility when using Color Grading Changer's Random option
+* Added lighter afternoon environment for maps where it's too dark
+
 V2.5.6
 * Fixed random option crashing
 * Added arena environment
