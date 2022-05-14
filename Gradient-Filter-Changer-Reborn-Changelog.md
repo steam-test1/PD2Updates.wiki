@@ -1,3 +1,8 @@
+V5.1
+* Added an option to reset the random table (Useful if you had set custom color gradings mod and you didn't remove them from the random table)
+* Fixed compatibility when using Tast's DayNight Changes Reborn's random option
+* Changing color grading now applies as soon as you change it except the random option 
+
 V5
 * Options have been reset to default (Due to updating the options code)
 * The random menu has been changed from excluding to selecting what color gradings you want to be included in the random selection
