@@ -1,3 +1,6 @@
+V5.2
+* Fixed a crash on startup
+
 V5.1
 * Added an option to reset the random table (Useful if you had set custom color gradings mod and you didn't remove them from the random table)
 * Fixed compatibility when using Tast's DayNight Changes Reborn's random option
