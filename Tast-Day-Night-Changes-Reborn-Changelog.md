@@ -1,3 +1,6 @@
+V2.5.8
+* Fixed a crash when the random list is empty
+
 V2.5.7
 * Added an option to reset the random table
 * Fixed compatibility when using Color Grading Changer's Random option
