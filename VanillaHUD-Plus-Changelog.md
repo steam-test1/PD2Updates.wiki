@@ -1,3 +1,6 @@
+V3.1.5.3
+* Fixed Burstfire
+
 V3.1.5.2
 * Added the missing weapons for the Real Weapon Names
 
