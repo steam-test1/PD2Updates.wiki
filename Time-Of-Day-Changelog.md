@@ -1,3 +1,7 @@
+V2.1
+* Fixed the custom_loc crash when clicking on level options (Credit Offyerrocker)
+* Added a temp fix for corrupt saves file 
+
 V2
 * The mod now organizes levels by contracts to make it easier to navigate
 * The menu no longer disappears
