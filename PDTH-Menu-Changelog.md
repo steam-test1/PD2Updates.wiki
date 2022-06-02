@@ -1,3 +1,6 @@
+V8.43
+* Fixed a crash after finishing a heist
+
 V8.42
 * Code Cleanup Part 1 fixes auto card pick mods not working
 
