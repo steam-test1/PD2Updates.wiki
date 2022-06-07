@@ -1,7 +1,10 @@
-V3.1.5.4 Next
+V3.1.5.4
 * Fixed a crash when TabStats is disabled
 * Fixed a potential crash when changing CrimeNet filters
 * Fixed a typo in the Fast.Net menu description
+* Switched to using Crime.NET filters for Fast.NET (Filters should now be remembered)
+* Fixed a font issue with Fast.NET server stats
+* Potential fix for a down counter crash
 
 V3.1.5.3
 * Fixed Burstfire
