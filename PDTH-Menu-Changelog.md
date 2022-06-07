@@ -1,3 +1,6 @@
+V8.44
+* Disabled GUI that conflicts with Fast.NET mods
+
 V8.43
 * Fixed a crash after finishing a heist
 
