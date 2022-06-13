@@ -1,3 +1,8 @@
+V3.1.5.5 next
+* Fixed Fast.Net showing all gamemodes
+* Added infamy 4 support to TabStats
+* Fixed an issue when the vanilla downcounter would still show when disabled
+*  
 V3.1.5.4
 * Fixed a crash when TabStats is disabled
 * Fixed a potential crash when changing CrimeNet filters
