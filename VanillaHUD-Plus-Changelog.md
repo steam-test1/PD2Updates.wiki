@@ -1,8 +1,11 @@
-V3.1.5.5 next
+V3.2
 * Fixed Fast.Net showing all gamemodes
 * Added infamy 4 support to TabStats
 * Fixed an issue when the vanilla downcounter would still show when disabled
-*  
+* Added Leech support to CustomHUD
+* Fixed crashes when using player turret and enemy health options in the latest heist
+* Fixed HUDList buff moving when using CustomHUD
+
 V3.1.5.4
 * Fixed a crash when TabStats is disabled
 * Fixed a potential crash when changing CrimeNet filters
