@@ -1,3 +1,12 @@
+V3.2.1
+* Should fix enemy health bar/circle crash
+* Added new loot to HUDList
+* Updated localization
+* Added new enemy to health bar/HUDList
+* Attempt to fix a profile menu crash
+* Fixed down counter not displaying when using CustomHUD
+* Fixed health panel not working correctly when using CustomHUD
+
 V3.2
 * Fixed Fast.Net showing all gamemodes
 * Added infamy 4 support to TabStats
