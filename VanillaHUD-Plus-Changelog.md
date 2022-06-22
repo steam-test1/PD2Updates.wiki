@@ -1,3 +1,5 @@
+V3.2.3
+* Fixed enemy health circle with previous update
 V3.2.2
 * Last attempt at fixing turret crash
 
