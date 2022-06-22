@@ -1,3 +1,7 @@
+V3.2.4
+* Redid the turret crash fix
+* Added the golf cart to driving hud it uses the default texture
+
 V3.2.3
 * Fixed enemy health circle with previous update
 
