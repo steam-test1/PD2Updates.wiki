@@ -6,6 +6,7 @@ V3.2.1
 * Attempt to fix a profile menu crash
 * Fixed down counter not displaying when using CustomHUD
 * Fixed health panel not working correctly when using CustomHUD
+* Added French translation by [Tripticon84](https://github.com/Tripticon84)
 
 V3.2
 * Fixed Fast.Net showing all gamemodes
