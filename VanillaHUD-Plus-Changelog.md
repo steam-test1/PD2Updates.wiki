@@ -1,3 +1,6 @@
+V3.2.2
+* Last attempt at fixing turret crash
+
 V3.2.1
 * Should fix enemy health bar/circle crash
 * Added new loot to HUDList
