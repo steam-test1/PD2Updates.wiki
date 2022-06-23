@@ -1,3 +1,7 @@
+V3.2.5
+* Fixed a potential crash with Swat Turrets
+* Added option to move the position of subtitles (General HUD Options > Other HUD Options > Set Subtitles Position)
+
 V3.2.4
 * Redid the turret crash fix
 * Added the golf cart to driving hud it uses the default texture
