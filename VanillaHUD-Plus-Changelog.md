@@ -1,3 +1,7 @@
+V3.2.6
+* Final turret crash fix
+* Renamed MUI Assault Fix to be clearer to what it actually does
+
 V3.2.5
 * Fixed a potential crash with Swat Turrets
 * Added option to move the position of subtitles (General HUD Options > Other HUD Options > Set Subtitles Position)
