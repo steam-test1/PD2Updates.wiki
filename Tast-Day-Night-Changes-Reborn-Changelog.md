@@ -1,3 +1,9 @@
+V3
+* Updated the mod to support environments addons
+* Fixed environment random option not working if you have Color Grading Changer's Random option on as well
+* Fixed the mod crashing if you have a empty or invalid environment
+* Added two new environments from Reservoir Dogs and Breakfast in Tijuana
+
 V2.5.8
 * Fixed a crash when the random list is empty
 
