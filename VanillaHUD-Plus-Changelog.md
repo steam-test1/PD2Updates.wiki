@@ -1,3 +1,9 @@
+V3.2.7
+* Updated french localization
+* Added a option to set the horizontal position of the buff list
+* Disabled CustomHUD and Vanilla Extras while playing in the VR version
+* Attempt at fixing the Leech UI not scaling with CustomHUD
+ 
 V3.2.6
 * Final turret crash fix
 * Renamed MUI Assault Fix to be clearer to what it actually does
