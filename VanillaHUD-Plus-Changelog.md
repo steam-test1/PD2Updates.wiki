@@ -1,3 +1,6 @@
+V3.2.8
+* Fixed missing localization
+
 V3.2.7
 * Updated french localization
 * Added a option to set the horizontal position of the buff list
