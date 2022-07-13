@@ -1,3 +1,10 @@
+V3.2.9
+* Fixed subtitle position setting not working
+* Increased the horizontal buff list offset max and min to 500 (Note some icons may get cut off when using the max and min values)
+* Attempt at fixing the armor break buff not following what it's set to
+* Fixed dodge values not showing without activating sicario smoke when using the perk deck
+* Added Golf Cart texture to DrivingHUD from Berk Rider
+
 V3.2.8
 * Fixed missing localization
 
