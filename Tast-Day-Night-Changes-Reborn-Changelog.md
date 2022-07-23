@@ -1,3 +1,6 @@
+V3.1
+* Added Spanish localization by [Kilowide](https://modworkshop.net/user/48642)
+
 V3
 * Updated the mod to support environments addons
 * Fixed environment random option not working if you have Color Grading Changer's Random option on as well
