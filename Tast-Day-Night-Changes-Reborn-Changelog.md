@@ -1,3 +1,6 @@
+V3.1.1
+* Added fallback to English localization
+
 V3.1
 * Added Spanish localization by [Kilowide](https://modworkshop.net/user/48642)
 
