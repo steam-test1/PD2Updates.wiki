@@ -1,3 +1,7 @@
+r7.5
+* Added Chinese localization by Arknights
+* Fixed remaining json errors in the mod
+
 r7.4
 * Fixed not been able to play heist music in menus
 
