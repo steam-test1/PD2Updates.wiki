@@ -1,3 +1,17 @@
+V3.2.10
+* Fixed BurstFire crash
+* Fixed DrivingHUD texture crash
+* Attempt 2 at disabling CustomHUD and Vanilla Extras while playing in the VR version
+* Fixed wave counter overlapping with HUDList
+* Fixed Fast.NET friends showing missing localization
+* Attempt at fixing profile menu crash
+* Disabled Damage Indicators in the VR version
+* Attempt at fixing damage popup crash
+* HUD Scaling now works with Vanilla and CustomHUD types
+* Fixed weapon color/skins display in CustomHUD from WolfHUD
+* Added some improvements to GamesInfo/HUDList from WolfHUD
+* Replaced multi laser fix from WolfHUD
+
 V3.2.9
 * Fixed subtitle position setting not working
 * Increased the horizontal buff list offset max and min to 500 (Note some icons may get cut off when using the max and min values)
