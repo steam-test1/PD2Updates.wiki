@@ -1,3 +1,8 @@
+V3.2.11
+* Reverted some improvements of GamesInfo/HUDList from WolfHUD, but kept some missing timers/items
+* May fix a interaction crash
+* Fixed ECM retrigger timer not showing
+
 V3.2.10
 * Fixed BurstFire crash
 * Fixed DrivingHUD texture crash
