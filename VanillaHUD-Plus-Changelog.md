@@ -1,3 +1,6 @@
+V3.2.12
+* Fixed a crash when using Sora's HUD Reborn
+
 V3.2.11
 * Reverted some improvements of GamesInfo/HUDList from WolfHUD, but kept some missing timers/items
 * May fix a interaction crash
