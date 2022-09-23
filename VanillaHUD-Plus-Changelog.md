@@ -1,3 +1,12 @@
+V3.2.13
+* Updated burstfire to support the new volley firemode
+* Updated CustomHUD to support the new volley firemode
+* Switched auto updates to GitLab
+* Fixed CustomHUD Leech display not scaling by MrDogit
+* Updated some Russian localization by MrDogit
+* Updated French localization by Tripticon84
+* Updated Chinese localization by Arknights
+
 V3.2.12
 * Fixed a crash when using Sora's HUD Reborn
 
