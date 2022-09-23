@@ -6,6 +6,7 @@ V3.2.13
 * Updated some Russian localization by MrDogit
 * Updated French localization by Tripticon84
 * Updated Chinese localization by Arknights
+* Added the new weapons to the Real Weapon Names option
 
 V3.2.12
 * Fixed a crash when using Sora's HUD Reborn
