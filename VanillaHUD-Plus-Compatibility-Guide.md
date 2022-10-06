@@ -18,19 +18,22 @@ Then click the button next to the view patch notes to download the latest versio
 # The Recommended settings are needed to prevent crashes with other HUDs
 
 **MUI Recommended Settings for Compatibility**
-
-||* VanillaHUD Plus > General Hud Panels Options > Select HUD Type Vanilla
+||
+* VanillaHUD Plus > General Hud Panels Options > Select HUD Type Vanilla
 * VanillaHUD Plus > General Hud Panels Options > Uncheck Enable Enhanced Objectives Panel
 * VanillaHUD Plus > General Hud Panels Options > Chat Options > Uncheck Custom Chat
 * VanillaHUD Plus > General Hud Panels Options > Suspicion Options > Uncheck Enable Suspicion Options
 * Optional Settings if MUI statistics is enabled
-* VanillaHUD Plus > General Hud Panels Options > Assault Banner Options > Uncheck Center and Advanced Assault Banner and check MUI Assault Fix
+* VanillaHUD Plus > General Hud Panels Options > Assault Banner Options > Uncheck Center and Advanced Assault Banner and check Disable Game Clock In the Assault Or Casing Box
 * VanillaHUD Plus > Interaction Options > check Custom HUDS Support
 * VanillaHUD Plus > HUD Info Options > Set Left List Offset to 200
 * VanillaHUD Plus > Tabstats Options > uncheck Use Tabstats
-* VanillaHUD Plus > HUD Info Options > Buff List Offset to 90||
+* VanillaHUD Plus > HUD Info Options > Buff List Offset to 90
+||
+
 
 -----
+
 
 **VoidUI Recommended Settings for Compatibility**
 ||
@@ -47,7 +50,9 @@ Then click the button next to the view patch notes to download the latest versio
 * VanillaHUD Plus >General Hud Panels Options > Other HUD Options > Uncheck Colored Joker Outlines
 ||
 
+
 -----
+
 
 **Restoration Mod/ HUD Standalone Recommended Settings for Compatibility**
 ||
@@ -60,7 +65,9 @@ Then click the button next to the view patch notes to download the latest versio
 * VanillaHUD Plus > General Hud Panels Options > Chat Options > Set Position From Bottom to 200
 ||
 
+
 -----
+
 
 **PDTH Hud Recommended Settings for Compatibility**
 ||
@@ -72,7 +79,9 @@ Then click the button next to the view patch notes to download the latest versio
 * VanillaHUD Plus > General Hud Panels Options > Chat Options > Set Position From Bottom to 132
 ||
 
+
 -----
+
 
 **HoloUI Recommended Settings for Compatibility**
 ||
@@ -82,7 +91,9 @@ Then click the button next to the view patch notes to download the latest versio
 * VanillaHUD Plus > General Hud Panels Options > Assault Banner Options > Uncheck Center Assault Banner
 ||
 
+
 -----
+
 
 **Sora's HUD Reborn Recommended Settings for Compatibility**
 ||
@@ -95,20 +106,24 @@ Then click the button next to the view patch notes to download the latest versio
 * VanillaHUD Plus > HUD Info Options > Set Left List Offset to 260
 ||
 
+
 -----
+
 
 **BL2HUD Recommended Settings for Compatibility**
 ||
 * VanillaHUD Plus > General Hud Panels Options > Select HUD Type VanillaHUD Extras
 * VanillaHUD Plus > General Hud Panels Options > Uncheck Enable Enhanced Objectives Panel
 * VanillaHUD Plus > General Hud Panels Options > Assault Banner Options > Uncheck Center Assault Banner
-* VanillaHUD Plus > General Hud Panels Options > Assault Banner Options > Check MUI Assault Fix
+* VanillaHUD Plus > General Hud Panels Options > Assault Banner Options > Check Disable Game Clock In the Assault Or Casing Box
 * VanillaHUD Plus > HUD Info Options > Set Right List Offset to 205
 * VanillaHUD Plus > HUD Info Options > Set Left List Offset to 240
 * VanillaHUD Plus > HUD Info Options > Buff List Offset to 170
 ||
 
+
 -----
+
 
 **NobleHUD Recommended Settings for Compatibility**
 ||
@@ -125,10 +140,9 @@ Then click the button next to the view patch notes to download the latest versio
 
 **Hotline Miami Hud Recommended Settings for Compatibility**
 ||
-*  VanillaHUD Plus > General Hud Panels Options > Select HUD Type VanillaHUD Extras
-* VanillaHUD Plus > General Hud Panels Options > Assault Banner Options > Uncheck Center Assault Banner
-* VanillaHUD Plus > General Hud Panels Options > Assault Banner Options > Uncheck Wave Counter
+* Fully compatible
 ||
+
 
 -----
 
@@ -144,6 +158,7 @@ Then click the button next to the view patch notes to download the latest versio
 * VanillaHUD Plus > General Hud Panels Options > Assault Banner Options > Uncheck Wave Counter
 ||
 
+
 -----
 
 **CSGO Recommended Settings for Compatibility**
@@ -151,6 +166,7 @@ Then click the button next to the view patch notes to download the latest versio
 *  VanillaHUD Plus > General Hud Panels Options > Select HUD Type Vanilla
 * VanillaHUD Plus > General Hud Panels Options > Uncheck Enable Enhanced Objectives Panel
 ||
+
 
 -----
 
@@ -183,6 +199,17 @@ Then click the button next to the view patch notes to download the latest versio
 ||
 WolfHUD CustomHUD and Enhanced Objectives Standalone Recommended Settings for Compatibility old
 * VanillaHUD Plus > General Hud Panels Options > Select HUD Type Vanilla
+||
+-----
+
+**WarFrame HUD Recommended Settings for Compatibility**
+||
+*  VanillaHUD Plus > General Hud Panels Options > Select HUD Type Vanilla
+* VanillaHUD Plus > General Hud Panels Options > Uncheck Enable Enhanced Objectives Panel
+* VanillaHUD Plus > Interaction Options > check Custom HUDS Support
+* VanillaHUD Plus > General Hud Panels Options > Assault Banner Options > Check Disable Game Clock In the Assault Or Casing Box
+* VanillaHUD Plus > General Hud Panels Options > Chat Options > Uncheck Custom Chat
+* VanillaHUD Plus > HUD Info Options > Set Right List Offset to 250
 ||
 
 -----
