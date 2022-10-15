@@ -1,3 +1,9 @@
+V3.2
+* Added San Martín Bank Exterior environment
+* Added unused Watchdog's Day 2 environment
+* Added night beta environment
+* Changed some localization to fix some names not displaying correctly in the random environment list
+
 V3.1.1
 * Added fallback to English localization
 
