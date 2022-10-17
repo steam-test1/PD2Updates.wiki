@@ -1,3 +1,6 @@
+V3.2.1
+* Improved localization function
+
 V3.2
 * Added San Martín Bank Exterior environment
 * Added unused Watchdog's Day 2 environment
