@@ -1,3 +1,6 @@
+r7.6
+* Fixed a crash when using certain HUD mods
+
 r7.5
 * Added Chinese localization by Arknights
 * Fixed remaining json errors in the mod
