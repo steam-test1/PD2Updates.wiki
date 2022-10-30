@@ -1,3 +1,6 @@
+r7.7
+* Added Spanish localization by [ElCabe99](https://modworkshop.net/user/91106)
+
 r7.6
 * Fixed a crash when using certain HUD mods
 
