@@ -1,3 +1,6 @@
+V2.8
+* Fixed headshot animation not working
+
 V2.7
 * Fixed double damage bug
 
