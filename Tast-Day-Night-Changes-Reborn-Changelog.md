@@ -1,3 +1,10 @@
+V3.3
+* Fixed broken textures when changing environments in the following heists:
+  * Birth of Sky
+  * Goat Simulator Day 2
+  * MidLand Ranch
+  * Lost In Transit
+
 V3.2.1
 * Improved localization function
 
