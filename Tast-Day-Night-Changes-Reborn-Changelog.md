@@ -1,3 +1,6 @@
+V3.3.1
+* Fixed incompatibility with the Intro Cinematics mod
+
 V3.3
 * Fixed broken textures when changing environments in the following heists:
   * Birth of Sky
