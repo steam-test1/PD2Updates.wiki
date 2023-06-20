@@ -1,3 +1,6 @@
+V8.45
+* Fixed a crash when online and in the mission briefing screen
+
 V8.44
 * Disabled GUI that conflicts with Fast.NET mods
 
