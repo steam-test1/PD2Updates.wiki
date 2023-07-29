@@ -1,3 +1,6 @@
+V8.46
+* Fixed crash in the mission briefing screen in an online lobby
+
 V8.45
 * Fixed a crash when online and in the mission briefing screen
 
