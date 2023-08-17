@@ -1,3 +1,8 @@
+V8.47
+* Fixed a crash at the lootdrop screen when a event or holdout is active
+* Fixed a crash when hovering over the back button in inventory submenus
+* Fixed a crash when using a controller in the mission briefing screen
+
 V8.46
 * Fixed crash in the mission briefing screen in an online lobby
 
