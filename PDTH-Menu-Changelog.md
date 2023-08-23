@@ -1,3 +1,9 @@
+V8.48
+* Added tips and controller image support in PDTH style to the level loading screen
+* Added a option to disable the PDTH level loading texture and use Payday 2 level previews
+* Added a option to disable the PDTH end screen texture
+* Added a option to disable the PDTH style menu backdrop to resemble the standalone version of the mission briefing screen 
+
 V8.47
 * Fixed a crash at the lootdrop screen when a event or holdout is active
 * Fixed a crash when hovering over the back button in inventory submenus
