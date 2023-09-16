@@ -1,3 +1,6 @@
+V8.49
+* Fixed not been able to proceed to the failure or pick card screen
+
 V8.48
 * Added tips and controller image support in PDTH style to the level loading screen
 * Added a option to disable the PDTH level loading texture and use Payday 2 level previews
