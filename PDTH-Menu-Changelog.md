@@ -1,3 +1,27 @@
+V9
+* Fixed Very Hard showing as Overkill is mission briefing screen
+* Early Crime Spree changes
+* Fixed crew loadouts clipping with chat in the loadouts screen
+* Fixed Holdout showing the assets tab in the loadouts screen
+* Started loading Crime Spree modifiers in the loadouts tab
+* Fixed Lobby Code position
+* Blackmarket and Inventory back button is now in the same font and size when using the PDTH font
+* Fixed outline showing in the Crime Spree loadouts screen
+* Difficultly level no longer shows when in the Holdout loadouts screen
+* Day info only shows on multiday heists when in the loadouts screen
+* Hide money video by Whurr
+* Changed back to overriding the original font
+* Implemented Whurr original textures
+* Added support for more languages
+* Attempt at fixing reticle and gadget customization
+* Fixed back marker not closing when exiting CrimeNet
+* Added back PDTH challenges support to the level loading screen
+* Fixed jukebox playlist items not showing
+* Fixed prestige circle not appearing in the mission end screen
+* The Continental Coins progress circle is now the same size as the exp circle in the mission end screen
+* Updated the risk screen icons in the mission end screen
+* Attempt at fixing the xp counting progress not counting smoothly in the mission end screen
+
 V8.49
 * Fixed not been able to proceed to the failure or pick card screen
 
