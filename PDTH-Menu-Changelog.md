@@ -1,3 +1,6 @@
+V9.1
+* Fixed a crash with the back marker in inventory menu
+
 V9
 * Fixed Very Hard showing as Overkill is mission briefing screen
 * Early Crime Spree changes
