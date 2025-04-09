@@ -1,3 +1,7 @@
+U240.7 (Final Update)
+* Updated for U240.7
+* Disabled when using VR (Requires the latest SuperBLT base mod for the disable in VR to function)
+
 U238
 * Updated for U238
 
